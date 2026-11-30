@@ -8,7 +8,7 @@ description: Werk de twee plaatjes van deze projectrepo bij, de datastroom (asse
 - **Datastroom** (`genereer_datastroom.py` → `assets/datastroom.svg`): één rij van links naar rechts: eigen gegevens, signaleren, ranglijst, gesprek. Alleen de Uitnodigingsregel zelf; benchmark en toolkit staan in de README.
 - **Wat er inmiddels ligt** (`genereer_aanbod.py` → `assets/aanbod.svg`): zes kaarten die laten zien dat alles klaarligt (methode, pilots, toolkit, juridisch, app, ondersteuning), met een slotregel.
 
-Pas de SVG's nooit met de hand aan. De gedeelde bouwstenen (kleuren, vakken, lijnen, legenda) staan in `npuls_svg.py`, een kopie uit de skill `projectrepo` in `cedanl/.github`. Pas die kopie niet aan; de layout staat in de twee genereer-scripts.
+Pas de SVG's nooit met de hand aan. De gedeelde bouwstenen (kleuren, vakken, lijnen, legenda) staan in `npuls_svg.py`, een kopie uit de skill `stroomschema` in `cedanl/.github`. Pas die kopie niet aan; de layout staat in de twee genereer-scripts.
 
 ## Stappen
 
@@ -21,7 +21,7 @@ Pas de SVG's nooit met de hand aan. De gedeelde bouwstenen (kleuren, vakken, lij
    Eerste keer op deze machine? Installeer dan eerst de browser: `uv run --with playwright playwright install chromium`
    `uv run --with playwright python .claude/skills/update-datastroom/screenshot.py assets/datastroom.svg /tmp/datastroom.png`
    `uv run --with playwright python .claude/skills/update-datastroom/screenshot.py assets/aanbod.svg /tmp/aanbod.png`
-   Bekijk beide PNG's. Loopt tekst buiten een vak, kort dan de tekst in. Maak vakken niet breder.
+   Stopt het script met "Tekst buiten een vak", kort die regels in. Bekijk daarna beide PNG's. Maak vakken niet breder.
 5. **Houd README en plaatjes gelijk.** Elk vak, elke lijn en elke kaart moet te herleiden zijn tot de README, de tool zelf of de presentaties. Geen verzonnen verbanden. Werk ook de `alt`-tekst van het plaatje in de README bij.
 
 ## Huisstijlregels (Npuls)
