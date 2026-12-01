@@ -28,7 +28,7 @@ In de praktijk zijn het zeven stappen, die elk jaar terugkomen:
 6. **Gesprek voeren** met de student.
 7. **Terugkijken** aan het eind van het jaar met het [template evaluatie](http://datagedrevenonderzoekmbo.nl/wp-content/uploads/2026/03/Business-Case-en-pilot-evaluatie-Uitnodigingsregel.pdf) en het nieuwe cohort toevoegen.
 
-Per stap meer uitleg: [Van data tot gesprek](https://cedanl.github.io/Uitnodigingsregel/van-data-tot-gesprek/).
+Uitleg over stap 2 tot en met 5 in de app: [Van data tot gesprek](https://cedanl.github.io/Uitnodigingsregel/van-data-tot-gesprek/).
 
 ## Wat er is
 
