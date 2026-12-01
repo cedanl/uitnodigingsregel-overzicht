@@ -48,7 +48,7 @@ Documenten voor de invoering, gebaseerd op de ervaringen uit de pilots, en een e
 
 ### Tools
 
-- **[De datapreparatie](https://github.com/cedanl/Uitnodigingsregel_datapreparatie)** bevat SQL-scripts om de gegevens uit het studentinformatiesysteem te halen, per systeem. Er zijn scripts voor EduArte en algemene scripts, zoals de afstand van huis tot de onderwijslocatie. Werkt je instelling met een ander systeem, of heb je een script dat er nog niet in staat? Voeg het toe met een pull request, zodat andere instellingen het ook kunnen gebruiken.
+- **[De datapreparatie](https://github.com/cedanl/Uitnodigingsregel_datapreparatie)** bevat SQL-scripts om de gegevens uit het studentinformatiesysteem te halen, per systeem. Er zijn scripts voor EduArte en algemene scripts, zoals de afstand van huis tot de onderwijslocatie. Werkt je instelling met een ander systeem, of heb je een script dat er nog niet in staat? Voeg het toe met een pull request, of meld het als issue, zodat andere instellingen het ook kunnen gebruiken.
 - **[De app](https://github.com/cedanl/Uitnodigingsregel)** maakt de ranglijst en een rapport over datakwaliteit en modelkwaliteit. Je klikt, je programmeert niet.
 - **[De benchmark](https://github.com/cedanl/uitnodigingsregel-benchmark)** laat zien of het model op de data van je instelling goed genoeg werkt, en welke gegevens daaraan bijdragen. Je kunt de uitkomst delen en vergelijken met andere instellingen.
 - **[student-signal](https://github.com/cedanl/student-signal)** is de rekenkern als library, voor ontwikkelaars die in eigen code willen rekenen.
