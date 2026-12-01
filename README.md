@@ -48,6 +48,7 @@ Documenten voor de invoering, gebaseerd op de ervaringen uit de pilots, en een e
 
 ### Tools
 
+- **[De datapreparatie](https://github.com/cedanl/Uitnodigingsregel_datapreparatie)** bevat SQL-scripts om de gegevens uit het studentinformatiesysteem te halen, per systeem. Er zijn scripts voor EduArte en algemene scripts, zoals de afstand van huis tot de onderwijslocatie. Werkt je instelling met een ander systeem, of heb je een script dat er nog niet in staat? Voeg het toe met een pull request, zodat andere instellingen het ook kunnen gebruiken.
 - **[De app](https://github.com/cedanl/Uitnodigingsregel)** maakt de ranglijst en een rapport over datakwaliteit en modelkwaliteit. Je klikt, je programmeert niet.
 - **[De benchmark](https://github.com/cedanl/uitnodigingsregel-benchmark)** laat zien of het model op de data van je instelling goed genoeg werkt, en welke gegevens daaraan bijdragen. Je kunt de uitkomst delen en vergelijken met andere instellingen.
 - **[student-signal](https://github.com/cedanl/student-signal)** is de rekenkern als library, voor ontwikkelaars die in eigen code willen rekenen.
@@ -71,7 +72,7 @@ Interesse? Zie [Contact](#contact).
 Kies de situatie die bij je past.
 
 1. **We oriënteren ons.** Lees [Het eenduidige verhaal](http://datagedrevenonderzoekmbo.nl/wp-content/uploads/2026/03/De-Uitnodigingsregel-Het-eenduidige-verhaal.pdf), bekijk de [demo-video van de app](https://github.com/cedanl/Uitnodigingsregel#demo) en vraag een informatiesessie aan.
-2. **We willen weten of het op onze data werkt.** Zet de gegevens klaar met de [variabelenlijst](https://github.com/cedanl/Uitnodigingsregel/blob/main/docs/Variabelen_Definities_v4.xlsx) en de [SQL-voorbeelden](https://github.com/cedanl/Uitnodigingsregel_datapreparatie) en draai de [benchmark](https://github.com/cedanl/uitnodigingsregel-benchmark). Liever samen? Vraag de twee dagen op locatie aan.
+2. **We willen weten of het op onze data werkt.** Zet de gegevens klaar met de [variabelenlijst](https://github.com/cedanl/Uitnodigingsregel/blob/main/docs/Variabelen_Definities_v4.xlsx) en de [SQL-scripts](https://github.com/cedanl/Uitnodigingsregel_datapreparatie) en draai de [benchmark](https://github.com/cedanl/uitnodigingsregel-benchmark). Liever samen? Vraag de twee dagen op locatie aan.
 3. **We starten een pilot.** Werk de toolkit door voor de voorbereiding, installeer de [app](https://cedanl.github.io/Uitnodigingsregel/aan-de-slag/) en gebruik de handleidingen voor teams.
 4. **We willen evalueren of opschalen.** Gebruik het [template evaluatie en business case](http://datagedrevenonderzoekmbo.nl/wp-content/uploads/2026/03/Business-Case-en-pilot-evaluatie-Uitnodigingsregel.pdf) en de [checklist opschalen](http://datagedrevenonderzoekmbo.nl/wp-content/uploads/2026/03/De-Uitnodigingsregel-Checklist-opschalen-na-de-pilot.pdf), en deel je uitkomst in het [gezamenlijke overzicht](https://cedanl.github.io/uitnodigingsregel-benchmark/).
 5. **We willen zelf bouwen of onderzoek doen.** Begin met de [broncode van de app](https://github.com/cedanl/Uitnodigingsregel). Wil je in eigen code rekenen, gebruik dan [student-signal](https://cedanl.github.io/student-signal/), de library waarmee de app rekent.
@@ -80,6 +81,13 @@ Kies de situatie die bij je past.
 
 <table>
 <tr><th align="left" width="18%">Tool</th><th align="left" width="18%">Voor wie</th><th align="left" width="24%">Wat gaat erin</th><th align="left" width="24%">Wat komt eruit</th><th align="left" width="16%">Begin hier</th></tr>
+<tr>
+<td valign="top"><a href="https://github.com/cedanl/Uitnodigingsregel_datapreparatie">Uitnodigingsregel_datapreparatie</a></td>
+<td valign="top">BI-medewerkers en functioneel beheerders die gegevens uit het studentinformatiesysteem halen.</td>
+<td valign="top">De database van het studentinformatiesysteem. Nu met scripts voor EduArte; scripts voor andere systemen zijn welkom.</td>
+<td valign="top">Gegevens per student, zoals vooropleiding, verzuim en cijfers, om klaar te zetten voor de app en de benchmark.</td>
+<td valign="top"><a href="https://github.com/cedanl/Uitnodigingsregel_datapreparatie#bijdragen">Scripts en bijdragen</a></td>
+</tr>
 <tr>
 <td valign="top"><a href="https://github.com/cedanl/Uitnodigingsregel">Uitnodigingsregel</a> (app)</td>
 <td valign="top">BI-medewerkers en data scientists. De ranglijst is voor SLB'ers en mentoren.</td>
@@ -107,7 +115,7 @@ Kies de situatie die bij je past.
 
 - De tools draaien op een computer van de instelling. Er gaan geen studentgegevens naar CEDA of naar een server.
 - Delen kan alleen met de benchmark, en alleen als de instelling dat wil. Wat gedeeld wordt, zijn uitkomsten per instelling, geen gegevens van studenten.
-- Elke tool heeft demodata, zodat je hem kunt bekijken zonder echte gegevens.
+- De app, de benchmark en student-signal hebben demodata, zodat je ze kunt bekijken zonder echte gegevens.
 
 ## Data en bronnen
 
