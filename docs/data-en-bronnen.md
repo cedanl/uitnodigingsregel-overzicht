@@ -24,7 +24,7 @@ Gebruik alleen gegevens die bekend zijn op het moment dat je uitnodigt. Nodig je
 ## Gegevens klaarzetten
 
 - [Variabelenlijst](https://github.com/cedanl/Uitnodigingsregel/blob/main/docs/Variabelen_Definities_v4.xlsx): de definities van de gebruikelijke gegevens.
-- [SQL-voorbeelden](https://github.com/cedanl/Uitnodigingsregel_datapreparatie) voor de export uit het studentinformatiesysteem.
+- [SQL-scripts voor de datapreparatie](https://github.com/cedanl/Uitnodigingsregel_datapreparatie) voor de export uit het studentinformatiesysteem, per systeem. Staat jouw systeem er niet bij? Voeg je eigen scripts toe met een pull request, of meld het als issue.
 - [Je data aanleveren](https://cedanl.github.io/Uitnodigingsregel/data-aanleveren/): welke bestanden en kolommen de app verwacht.
 - [Gedeelde variabelen](https://github.com/cedanl/uitnodigingsregel-benchmark#gedeelde-variabelen): de lijst waarmee de benchmark uitkomsten van instellingen vergelijkbaar maakt.
 

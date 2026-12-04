@@ -1,6 +1,6 @@
 # Uitnodigingsregel-overzicht
 
-Projectrepo van CEDA/Npuls. Bevat alleen documentatie: alles over de Uitnodigingsregel op één plek, met verwijzingen naar de toolkit en de drie tools. Geen code, behalve de scripts die de twee plaatjes maken.
+Projectrepo van CEDA/Npuls. Bevat alleen documentatie: alles over de Uitnodigingsregel op één plek, met verwijzingen naar de toolkit, de drie tools en de datapreparatie (`cedanl/Uitnodigingsregel_datapreparatie`, SQL-scripts per studentinformatiesysteem waar instellingen zelf scripts aan toevoegen). Geen code, behalve de scripts die de twee plaatjes maken.
 
 ## Inhoud
 
@@ -19,7 +19,7 @@ Projectrepo van CEDA/Npuls. Bevat alleen documentatie: alles over de Uitnodiging
 - De README is een complete productpagina: wat de Uitnodigingsregel is, wat er is (toolkit, tools, ondersteuning) en hoe een instelling begint. Geen overzicht van de techniek; de tools zijn één onderdeel van het aanbod.
 - Noem geen partnerorganisaties als afzender of eigenaar. Uitzondering: bij de toolkit staat dat die is ontwikkeld binnen de Datacoalitie Datagedreven Onderzoek, met link naar hun site. De pilots zijn "pilots bij mbo-instellingen".
 - Nederlands. Schrijf voor lezers zonder technische voorkennis: bondig, direct, geen verkooppraat.
-- Link naar de README's en docs van de drie tools; kopieer er niets uit. Houd de tooltabel, de datastroom en `docs/data-en-bronnen.md` gelijk met die repo's.
+- Link naar de README's en docs van de drie tools en de datapreparatie; kopieer er niets uit. Houd de tooltabel, de datastroom en `docs/data-en-bronnen.md` gelijk met die repo's.
 - Huisstijl: Npuls. Alleen kleurcombinaties uit de huisstijl, General Sans met Arial als terugval, zwarte lijnen. Geen Npuls-logo op de pagina.
 - Presentaties staan in `cedanl/clidev-presentaties/exports/`. Link ernaartoe; zet geen PDF's in deze repo.
 - Ondersteuning noemen zoals CEDA die aanbiedt in de presentaties. Geen toezeggingen die daar niet staan.
